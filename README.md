@@ -53,3 +53,7 @@ Each change is logged to `~/Library/Logs/camera-hd.log`, with the time in UTC:
 launchctl bootout gui/$(id -u)/local.camera-hd
 rm ~/Library/LaunchAgents/local.camera-hd.plist ~/.local/bin/camera-hd
 ```
+
+## Licence
+
+This project is available under the [MIT License](LICENSE).
